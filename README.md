@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Hi, I'm Sindhu  
 
-<!--
-**Sin542/Sin542** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Final-year BCA Student**  
+💻 Building projects in **Python, Java, and MySQL**  
+🤖 Currently working on an **AI/ML-based Sign Language Detection** system  
+🌱 Always eager to **learn, build, and share knowledge**  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Skills & Tools
+- Python | Java | C | C++  
+- HTML | CSS | JavaScript  
+- MySQL | Flask | Django (learning)  
+
+---
+
+### 🚀 Projects
+- 🤖 **AI-based Sign Language Detection** – Python + MediaPipe + Flask + MySQL  
+- 💬 **Chat Application** – Real-time messaging project  
+- 🔑 **Login & Registration System** – Secure authentication with MySQL  
+
+---
+
+📫 Connect with me on [LinkedIn](https://www.linkedin.com/) | [GitHub](https://github.com/Sin542)
