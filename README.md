@@ -21,4 +21,4 @@
 
 ---
 
-📫 Connect with me on [LinkedIn](https://www.linkedin.com/) | [GitHub](https://github.com/Sin542)
+📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/sindhu-c-software/) | [GitHub](https://github.com/Sin542)
