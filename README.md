@@ -19,7 +19,7 @@
 - 🌐 **[Portfolio Website](https://github.com/Sin542/Portfolio)** – Next.js site customized from an open-source template
 - 💬 **[Iron Lady Chatbot & To-Do List](https://github.com/Sin542/IronLadyProject)** – Flask web app with an FAQ chatbot
 
----
+
 
 ---
 📫 Connect with me: [Portfolio](https://sindhu-c-portfolio.vercel.app) | [LinkedIn](https://www.linkedin.com/in/sindhu-c-software/) | [GitHub](https://github.com/Sin542)
