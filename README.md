@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Sindhu  
 
-🎓 **Final-year BCA Student**  
+🎓 🎓 **BCA Graduate (2025) | Python Full Stack Developer | AI & ML Enthusiast** 
 💻 Building projects in **Python, Java, and MySQL**  
 🤖 Currently working on an **AI/ML-based Sign Language Detection** system  
 🌱 Always eager to **learn, build, and share knowledge**  
