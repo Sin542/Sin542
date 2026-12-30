@@ -20,5 +20,4 @@
 - 🔑 **Login & Registration System** – Secure authentication with MySQL  
 
 ---
-
-📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/sindhu-c-software/) | [GitHub](https://github.com/Sin542)
+📫 Connect with me: [Portfolio](https://sindhu-c-portfolio.vercel.app) | [LinkedIn](https://www.linkedin.com/in/sindhu-c-software/) | [GitHub](https://github.com/Sin542)
